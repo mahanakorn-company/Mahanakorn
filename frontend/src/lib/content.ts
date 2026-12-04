@@ -29,7 +29,7 @@ export const img = {
   pineappleCurry: { src: '/img/pineapple-curry.jpg', alt: 'Vegetarian pineapple curry served in pineapple halves on banana leaf, with the Mahanakorn card' },
   fineDining: { src: '/img/fine-dining-mango.jpg', alt: 'Mango sticky rice with green sticky rice, gold leaf, coconut ice cream and an edible flower on a white plate' },
   // Client photos, second batch (October 2026). Every photo is used in one place only.
-  privateGuests: { src: '/img/private-guests.jpg', alt: 'Friends sharing a meal and reading the menu at an outdoor table' },
+  teamServing: { src: '/img/team-serving.jpg', alt: 'Mahanakorn servers in branded aprons serving a smoked drink tableside to a guest' },
   fineDiningCurry: { src: '/img/fine-dining-curry.jpg', alt: 'A Thai curry with prawn in a ribbed white bowl, carried to the table' },
   guestsMenu: { src: '/img/guests-menu.jpg', alt: 'Two guests reading the menu at the bar' },
   weddingLiveCounter: { src: '/img/wedding-live-counter.jpg', alt: 'A guest choosing food at the Mahanakorn live counters in a wedding tent, with chefs serving' },
@@ -151,7 +151,7 @@ export const profile = {
 /** The four services we offer (Home and Services pages). `id` is the anchor on the Services page. */
 export const eventTypes: { id: string; name: string; image: Img; line: string; text: string }[] = [
   { id: 'weddings', name: 'Vows Beyond Borders', image: img.pineappleCurry, line: 'Destination and Indian weddings', text: 'Every event of the wedding weekend, from the welcome dinner to the farewell brunch.' },
-  { id: 'parties', name: 'Private Events', image: img.privateGuests, line: 'Customized Menus', text: 'Our private dining experiences are flawlessly executed from menu curation to tableside service.' },
+  { id: 'parties', name: 'Private Events', image: img.teamServing, line: 'Customized Menus', text: 'Our private dining experiences are flawlessly executed from menu curation to tableside service.' },
   { id: 'company', name: 'Corporate Events', image: img.teamBangkok, line: 'Large Scale Capacity', text: 'We design and execute private corporate events with precision and style. Whether hosting 20 executives or 500 guests, we bring together refined cuisine and seamless service — anywhere in the world.' },
   { id: 'private', name: 'Fine Dining', image: img.fineDiningCurry, line: 'Personalized Culinary Services', text: profile.privateDining[0].text }
 ];
